@@ -1,0 +1,27 @@
+main {
+  padding: 1rem;
+  border: 1px solid;
+  border-radius: 0.25rem;
+}
+
+article {
+  border: solid black 1px;
+  border-radius: 0.25rem;
+  padding: 1ch;
+}
+
+article,
+main {
+  display: grid;
+  gap: 1ch;
+}
+
+#root {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+table {
+  border-collapse: collapse;
+}
